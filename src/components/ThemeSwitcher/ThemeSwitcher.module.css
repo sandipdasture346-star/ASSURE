@@ -1,0 +1,19 @@
+.switcher {
+  position: fixed;
+  right: 1.5rem;
+  top: 1.5rem;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--secondary);
+  box-shadow: 0 20px 48px rgba(17, 24, 39, 0.12);
+  display: grid;
+  place-items: center;
+  z-index: 1400;
+}
+
+.dark-theme .switcher {
+  background: #111827;
+  color: #fff;
+}

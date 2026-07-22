@@ -1,0 +1,75 @@
+.gallery {
+  padding: 5rem 2rem;
+  background: #f7f7f7;
+}
+
+.head {
+  max-width: 860px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.label {
+  display: inline-flex;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  background: rgba(227, 30, 36, 0.08);
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.head h2 {
+  margin-top: 1rem;
+  font-size: clamp(2.1rem, 3vw, 2.8rem);
+  color: var(--secondary);
+}
+
+.card {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(17, 24, 39, 0.07);
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.meta {
+  padding: 1.4rem 1.35rem;
+  background: #fff;
+}
+
+.meta h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1.1rem;
+  color: var(--secondary);
+}
+
+.meta p {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.swiper {
+  padding-bottom: 2.5rem;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--secondary);
+}
+
+.swiper-pagination-bullet {
+  background: rgba(17, 24, 39, 0.3);
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--primary);
+}
